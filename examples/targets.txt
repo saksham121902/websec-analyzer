@@ -1,0 +1,5 @@
+http://example.com
+http://testsite.com
+http://vulnerable-app.com
+http://demo.test.com
+http://myapp.local

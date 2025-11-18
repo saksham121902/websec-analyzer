@@ -1,0 +1,21 @@
+# Example configuration settings for the web application security analyzer
+scanner:
+  timeout: 30
+  max_concurrent_scans: 5
+  output_format: json
+
+targets:
+  urls:
+    - http://example.com
+    - http://testsite.com
+
+reporting:
+  enable_html_report: true
+  enable_json_report: true
+  enable_sarif_report: false
+
+authentication:
+  method: none
+  credentials:
+    username: ""
+    password: ""
